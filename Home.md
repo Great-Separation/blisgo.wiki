@@ -1,7 +1,7 @@
 # 분리ㅅㄱ
 분리배출 도우미 사전 4차
-[PDF](assets/분리ㅅㄱV4.pdf)
-![180x180](assets/icon.png)
+
+[PDF](https://github.com/Great-Separation/blisgo/files/15455735/V4.pdf)
 
 
 ## 기간
